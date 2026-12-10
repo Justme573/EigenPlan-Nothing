@@ -20,28 +20,28 @@ abstract class CustomSubjectColor with _$CustomSubjectColor {
 
   static const CustomSubjectColor regularColor = CustomSubjectColor(
     '',
-    Colors.lightGreen,
+    Color(0xFF3A3A3A),
     Colors.white,
   );
-  static final CustomSubjectColor examColor = CustomSubjectColor(
+  static const CustomSubjectColor examColor = CustomSubjectColor(
     '',
-    Colors.red[900]!,
+    Color(0xFF7A0E12),
     Colors.white,
   );
   static const CustomSubjectColor irregularColor = CustomSubjectColor(
     '',
-    Colors.orange,
-    Colors.white,
+    Color(0xFFB0B0B0),
+    Colors.black,
   );
   static const CustomSubjectColor cancelledColor = CustomSubjectColor(
     '',
-    Colors.red,
+    Color(0xFFD71921),
     Colors.white,
   );
   static const CustomSubjectColor emptyColor = CustomSubjectColor(
     '',
-    Colors.grey,
-    Colors.black,
+    Color(0xFF1E1E1E),
+    Color(0xFF888888),
   );
 }
 
