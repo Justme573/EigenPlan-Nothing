@@ -21,23 +21,9 @@ class SentrySettings extends _$SentrySettings {
 }
 
 Future<void> enableSentry() async {
-  if (Sentry.isEnabled) {
-    return;
-  }
-
-  await SentryFlutter.init((options) {
-      options
-        ..dsn = 'https://1be6b663150041f6be6a7a4375e5599f@o4504990166155264.ingest.sentry.io/4504990173167616'
-        ..tracesSampleRate = 0.2
-        ..debug = false
-        ..beforeSend = (event, hint) {
-          if (sharedPreferences.getBool('sentryEnabled') != true) {
-            return null;
-          }
-          return event;
-        };
-    },
-  );
+  // Fork: Fehlerberichte sind deaktiviert. Die DSN des Original-Projekts
+  // wurde entfernt, es wird nichts an Sentry gesendet.
+  return;
 }
 
 Future<void> disableSentry() async {
