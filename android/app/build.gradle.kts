@@ -44,6 +44,21 @@ android {
 
         multiDexEnabled = true
     }
+    buildFeatures {
+        resValues = true
+    }
+    flavorDimensions += "design"
+    productFlavors {
+        create("nothing") {
+            dimension = "design"
+            resValue("string", "app_name", "EigenPlan Nothing")
+        }
+        create("bts") {
+            dimension = "design"
+            applicationIdSuffix = ".bts"
+            resValue("string", "app_name", "EigenPlan BTS")
+        }
+    }
 
     signingConfigs {
         // Gradle configures this whole `android {}` block for every task, including

@@ -10,7 +10,7 @@ import 'package:your_schedule/ui/screens/loading_screen/loading_error_screen.dar
 import 'package:your_schedule/ui/screens/login_screen/welcome_screen.dart';
 import 'package:your_schedule/ui/screens/main_shell/main_shell.dart';
 import 'package:your_schedule/util/initialization.dart';
-import 'package:your_schedule/theme/nothing_theme.dart';
+import 'package:your_schedule/theme/app_theme.dart';
 
 
 void main() async {
@@ -52,8 +52,8 @@ class _MyAppState extends ConsumerState<MyApp> {
     return MaterialApp(
       title: 'EigenPlan',
       home: const ConsentGate(child: Initializer()),
-      theme: nothingTheme(Brightness.light),
-      darkTheme: nothingTheme(Brightness.dark),
+      theme: appTheme(Brightness.light),
+      darkTheme: appTheme(Brightness.dark),
       themeMode: theme,
     );
   }
